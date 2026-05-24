@@ -1,0 +1,29 @@
+# Secrets
+.env
+.env.local
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Local data / state
+data/
+results/
+qdrant_storage/
+
+# Thesis / docs (kept out of public code repo)
+docs/
+*.docx
+Архитектура_*.md
+
+# IDE / tooling
+.claude/
+.idea/
+.vscode/
+*.swp
+.DS_Store
